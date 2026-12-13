@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+scratch/
+.env
+*.key
+*.pem
+README-private.md
+PROJECT-NOTES-private.md
