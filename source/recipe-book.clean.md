@@ -100,8 +100,8 @@
 |---|---|
 | 00 flour | 172.5 g |
 | Semolina flour | 150 g |
-| Whole eggs | 4 |
-| Sea salt | ¾ tsp |
+| Whole eggs | 4 large (about 200 g beaten; weigh it) |
+| Fine sea salt | 4.5 g (¾ tsp) |
 
 #### 900 g flour batch (scale factor 2.7907, about 1,470 g dough)
 
@@ -110,13 +110,13 @@
 | 00 flour | 481 g |
 | Semolina flour | 419 g |
 | Beaten egg | 558 g (about 11 large; weigh it) |
-| Fine sea salt | 12.5 g |
+| Fine sea salt | 12.6 g (about 2 tsp) |
 | Extra semolina, on hand | about 100 g |
 
-**Steps**
+**Steps (both sizes)**
 
-1. Mix in two halves.
-2. Knead 8–10 min.
+1. Mix the flours and salt, then add the egg. For the 900 g batch, mix and knead in two halves.
+2. Knead 8–10 min. If it's sticky, work in extra semolina a spoonful at a time.
 3. Rest 30 min or more, wrapped.
 
 **Notes**
@@ -181,7 +181,7 @@
 **Notes**
 
 - Oikos Pro is 2% milkfat, not fat-free.
-- Whole batch: about 900 kcal, 123 g protein, 57 g carbs, 16 g fat, 1453 mg sodium.
+- Whole batch: about 900 kcal, 123 g protein, 57 g carbs, 16 g fat, about 1,450 mg sodium.
 - Possible later tweak, not tested: graham crumbs or berries on top.
 
 ## Drinks
@@ -199,7 +199,7 @@ Pitcher = 8 drinks (scale factor ×8). Quick pick: Classic is the baseline. Mezc
 | Fresh orange juice | 1 oz (30 ml) | 1 cup (237 ml) |
 | Cointreau | ½ oz (15 ml) | ½ cup (118 ml) |
 | Agave syrup | ¼ oz (7 ml) | ¼ cup (59 ml) |
-| Cold water (no-ice method only) | — | 6.8 oz (201 ml) |
+| Cold water (no-ice method only) | none (shaking adds it) | 6.8 oz (201 ml) |
 
 Rim: kosher salt. Shake with ice for 12–15 seconds. Strain over fresh ice.
 
@@ -219,7 +219,7 @@ ABV math:
 | Fresh orange juice | 1 oz (30 ml) | 1 cup (237 ml) |
 | Cointreau | ½ oz (15 ml) | ½ cup (118 ml) |
 | Agave syrup | ½ oz (15 ml) | ½ cup (118 ml) |
-| Cold water (no-ice method only) | — | 7.2 oz (213 ml) |
+| Cold water (no-ice method only) | none (shaking adds it) | 7.2 oz (213 ml) |
 
 Rim: kosher salt. If it's too smoky, split the spirit into ¾ oz mezcal and ¾ oz blanco tequila.
 
@@ -240,7 +240,7 @@ ABV math:
 | Fresh lime juice | 1 oz (30 ml) | 1 cup (237 ml) |
 | Cointreau | ½ oz (15 ml) | ½ cup (118 ml) |
 | Agave syrup | ¼ oz (7 ml) | ¼ cup (59 ml) |
-| Cold water (no-ice method only) | — | 8.4 oz (248 ml) |
+| Cold water (no-ice method only) | none (shaking adds it) | 8.4 oz (248 ml) |
 
 Rim: equal parts kosher salt and Tajín. Don't add extra purée, because it dilutes the drink.
 

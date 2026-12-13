@@ -183,6 +183,13 @@ def parse_source(text):
                 k = next((n for n, b in enumerate(body) if b["type"] == "table"), len(body))
                 intro, body = body[:k], body[k:]
                 variants.append({"id": "recipe", "label": "", "blocks": body})
+            # "**Steps (both sizes)**" (and the blocks up to **Notes**) belongs to every size of the recipe.
+            if len(variants) > 1:
+                last = variants[-1]["blocks"]
+                k = next((n for n, b in enumerate(last) if b["type"] == "h" and "both sizes" in b["text"].lower()), None)
+                if k is not None:
+                    notes = last[k:] + notes
+                    variants[-1]["blocks"] = last[:k]
             recipes.append({"id": slug(rec_name), "name": rec_name, "category": cat_name, "intro": intro,
                             "variants": variants, "notes": notes, "shared": []})
             ids.append(slug(rec_name))

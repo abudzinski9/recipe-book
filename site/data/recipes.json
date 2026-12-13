@@ -325,11 +325,11 @@
         ],
         [
          "Whole eggs",
-         "4"
+         "4 large (about 200 g beaten; weigh it)"
         ],
         [
-         "Sea salt",
-         "¾ tsp"
+         "Fine sea salt",
+         "4.5 g (¾ tsp)"
         ]
        ]
       }
@@ -360,30 +360,30 @@
         ],
         [
          "Fine sea salt",
-         "12.5 g"
+         "12.6 g (about 2 tsp)"
         ],
         [
          "Extra semolina, on hand",
          "about 100 g"
         ]
        ]
-      },
-      {
-       "type": "h",
-       "text": "Steps"
-      },
-      {
-       "type": "ol",
-       "items": [
-        "Mix in two halves.",
-        "Knead 8–10 min.",
-        "Rest 30 min or more, wrapped."
-       ]
       }
      ]
     }
    ],
    "notes": [
+    {
+     "type": "h",
+     "text": "Steps (both sizes)"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "Mix the flours and salt, then add the egg. For the 900 g batch, mix and knead in two halves.",
+      "Knead 8–10 min. If it's sticky, work in extra semolina a spoonful at a time.",
+      "Rest 30 min or more, wrapped."
+     ]
+    },
     {
      "type": "h",
      "text": "Notes"
@@ -580,7 +580,7 @@
      "type": "ul",
      "items": [
       "Oikos Pro is 2% milkfat, not fat-free.",
-      "Whole batch: about 900 kcal, 123 g protein, 57 g carbs, 16 g fat, 1453 mg sodium.",
+      "Whole batch: about 900 kcal, 123 g protein, 57 g carbs, 16 g fat, about 1,450 mg sodium.",
       "Possible later tweak, not tested: graham crumbs or berries on top."
      ]
     }
@@ -635,7 +635,7 @@
         ],
         [
          "Cold water (no-ice method only)",
-         "—"
+         "none (shaking adds it)"
         ]
        ]
       },
@@ -852,7 +852,7 @@
         ],
         [
          "Cold water (no-ice method only)",
-         "—"
+         "none (shaking adds it)"
         ]
        ]
       },
@@ -1071,7 +1071,7 @@
         ],
         [
          "Cold water (no-ice method only)",
-         "—"
+         "none (shaking adds it)"
         ]
        ]
       },
