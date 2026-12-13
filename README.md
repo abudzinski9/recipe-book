@@ -40,3 +40,7 @@ python3 scripts/screenshots.py . local media-proof   # screenshots (pass the liv
 ## Style
 
 Trebuchet MS, accent #da2c3f, deep reds and blues. Scope line: recipes only, as listed in the source at the date in the footer.
+
+## Status
+
+Live since Dec 13, 2026, about 4:15 PM CT (commit a28d6a4). 8 recipes, 13 sizes. Tests: tests/test_data.py 115 PASS, tests/test_site.py 0 failures on the live URL. All six criteria in CUT-2026-12-13.md: PASS. Display code audit by Lemon: requested, not yet done.
