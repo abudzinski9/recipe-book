@@ -27,7 +27,12 @@ OUT = os.path.join(ROOT, "site", "data", "recipes.json")
 SANITIZE_RULES = [
     ("status line (cook dates, ratings)", r"^\*\*Status:\*\*", "drop"),
     ("book-level count and status line", r"^(\d+ recipes in \d+ categories\.|Status and ratings as recorded\.)", "drop"),
+    ("quoted rating", r"^- \"\d+/10", "drop"),
 ]
+# Personal phrases live in private-rules.json (gitignored, never pushed): {"sanitize": [[name, regex, "drop"|"cut"]], "forbidden": "regex"}
+PRIVATE_RULES = os.path.join(ROOT, "private-rules.json")
+if os.path.exists(PRIVATE_RULES):
+    SANITIZE_RULES += [tuple(x) for x in json.load(open(PRIVATE_RULES, encoding="utf-8"))["sanitize"]]
 
 
 def sanitize(raw):

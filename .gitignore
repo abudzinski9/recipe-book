@@ -6,3 +6,4 @@ scratch/
 *.pem
 README-private.md
 PROJECT-NOTES-private.md
+private-rules.json
