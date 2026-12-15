@@ -14,7 +14,7 @@ A public, phone-friendly page for the household's recipes, set up like the Turtl
 
 The recipe content comes from a separate recipe source file kept outside this repo (`recipe-book.md`). Every number and unit is copied exactly. Nothing is computed, scaled or rounded here. The sizes on each recipe are only the sizes the source lists.
 
-The build strips lines that do not belong on a public site (cook dates and ratings, quoted opinions, one dated bake log, and one heading's wording). The rules are in `SANITIZE_RULES` in `scripts/build.py`. The cleaned copy is `source/recipe-book.clean.md`. The raw file and the removed lines stay out of this repo.
+The build strips lines that do not belong on a public site (cook dates and ratings, quoted opinions, one dated bake log, and one heading's wording). The generic rules are in `SANITIZE_RULES` in `scripts/build.py`; the rest are kept in a local file that is not in this repo. A raw build refuses to run without that file. The cleaned copy is `source/recipe-book.clean.md`. The raw file and the removed lines stay out of this repo.
 
 ## How to build and test
 

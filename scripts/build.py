@@ -66,6 +66,10 @@ def main():
             old = json.load(open(OUT, encoding="utf-8"))
             as_of = old["as_of"]
     else:
+        # Fail closed: a raw build without the private rules would publish lines that must be stripped.
+        if not os.path.exists(PRIVATE_RULES):
+            sys.exit("REFUSING raw build: private-rules.json is missing, so private lines would not be stripped. "
+                     "Restore that file, or use --from-clean.")
         raw = open(a.source, encoding="utf-8").read()
         clean, removed = sanitize(raw)
         os.makedirs(os.path.dirname(CLEAN), exist_ok=True)

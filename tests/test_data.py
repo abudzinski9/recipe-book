@@ -65,12 +65,12 @@ check("every category recipe id exists", all(i in {r["id"] for r in data["recipe
 check("as_of is set", bool(re.match(r"^[A-Z][a-z]{2} \d{1,2}, 20\d\d$", data["as_of"])), data["as_of"])
 
 # No personal text on the public site: scan the clean source, the data and the site files.
-FORBIDDEN_RX = r"/workspace|Status:|Cooked (Nov|Dec)|\\d/10"
+FORBIDDEN_RX = r"/workspace|Status:|Cooked (Nov|Dec)|\d/10"
 _pr = os.path.join(ROOT, "private-rules.json")
 if os.path.exists(_pr):
     FORBIDDEN_RX += "|" + json.load(open(_pr, encoding="utf-8"))["forbidden"]
 else:
-    print("NOTE: private-rules.json missing, name/place terms not scanned")
+    check("private-rules.json is present (name/place terms must be scanned)", False, "missing; restore it, this test does not pass without it")
 FORBIDDEN = re.compile(FORBIDDEN_RX, re.I)
 bad = []
 for rel in ["source/recipe-book.clean.md", "site/data/recipes.json", "site/index.html", "site/app.js", "site/style.css"]:
